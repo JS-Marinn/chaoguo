@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Chao Guo - El mejor restaurante de comida china en Neiva. Sabores imperiales, ingredientes frescos.">
+    <meta name="keywords" content="comida china neiva, restaurante chino, arroz chino, chao guo">
+    <meta name="author" content="Chao Guo">
+    <meta property="og:title" content="Chao Guo | Experiencia Imperial en Neiva">
+    <meta property="og:image" content="images/hero_bg.png">
+    <title>Chao Guo | Cocina Imperial</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rojo-imperial': '#800000', /* Maroon/Dark Red */
+                        'oro-antiguo': '#C5A059', /* Muted Gold */
+                        'negro-tinta': '#0F172A', /* Dark Slate */
+                        'crema-papel': '#F9F7F2', /* Warm Off-white */
+                        'gris-piedra': '#4B5563',
+                    },
+                    fontFamily: {
+                        'cinzel': ['"Cinzel"', 'serif'],
+                        'raleway': ['"Raleway"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'pattern-clouds': "url('https://www.transparenttextures.com/patterns/clouds.png')",
+                        'pattern-paper': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Raleway:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Custom Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            animation-fill-mode: forwards;
+        }
+
+        .is-visible {
+            animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+
+        .delay-200 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-300 {
+            animation-delay: 0.3s;
+        }
+
+        /* Texture Overlay */
+        .texture-overlay {
+            position: absolute;
+            inset: 0;
+            background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body class="font-raleway text-negro-tinta bg-crema-papel antialiased selection:bg-rojo-imperial selection:text-white">
+
+    <!-- Header -->
+    <header id="main-header"
+        class="fixed w-full top-0 z-50 transition-all duration-500 bg-negro-tinta/95 backdrop-blur-sm border-b border-oro-antiguo/30">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="text-2xl font-cinzel font-bold text-oro-antiguo tracking-widest">CHAO GUO</div>
+            </div>
+            <ul class="hidden md:flex space-x-10">
+                <li><a href="#hero"
+                        class="text-gray-300 font-medium hover:text-oro-antiguo transition-colors text-sm tracking-widest uppercase">Inicio</a>
+                </li>
+                <li><a href="#historia"
+                        class="text-gray-300 font-medium hover:text-oro-antiguo transition-colors text-sm tracking-widest uppercase">Historia</a>
+                </li>
+                <li><a href="#menu"
+                        class="text-gray-300 font-medium hover:text-oro-antiguo transition-colors text-sm tracking-widest uppercase">Menú</a>
+                </li>
+                <li><a href="#reservas"
+                        class="px-5 py-2 border border-oro-antiguo text-oro-antiguo font-medium hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300 text-sm tracking-widest uppercase rounded-sm">Reservar</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+            <!-- Background Image with Parallax feel -->
+            <div class="absolute inset-0 z-0">
+                <img src="images/hero_bg.png" alt="Ambiente Chao Guo"
+                    class="w-full h-full object-cover scale-105 filter brightness-[0.4]">
+                <div class="absolute inset-0 bg-gradient-to-t from-negro-tinta via-transparent to-transparent"></div>
+            </div>
+
+            <div class="relative z-10 max-w-4xl mx-auto text-center px-6">
+                <span
+                    class="block text-oro-antiguo font-cinzel text-lg md:text-xl mb-4 tracking-[0.3em] animate-on-scroll">BIENVENIDOS
+                    A</span>
+                <h1
+                    class="text-6xl md:text-8xl font-cinzel font-bold text-white mb-8 leading-tight drop-shadow-2xl animate-on-scroll delay-100">
+                    CHAO <span class="text-rojo-imperial">GUO</span>
+                </h1>
+                <div class="w-24 h-1 bg-oro-antiguo mx-auto mb-8 animate-on-scroll delay-200"></div>
+                <p
+                    class="text-xl md:text-2xl text-gray-200 mb-10 font-light max-w-2xl mx-auto leading-relaxed animate-on-scroll delay-200">
+                    Donde la tradición milenaria se encuentra con la elegancia moderna.
+                </p>
+                <a href="#menu"
+                    class="group relative inline-flex items-center justify-center px-8 py-4 overflow-hidden font-cinzel font-bold text-white transition-all duration-300 bg-rojo-imperial rounded-sm hover:bg-red-900 focus:outline-none focus:ring animate-on-scroll delay-300">
+                    <span
+                        class="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-56 group-hover:h-56 opacity-10"></span>
+                    <span class="relative tracking-widest">DESCUBRIR SABORES</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Historia Section -->
+        <section id="historia" class="py-24 px-6 bg-crema-papel relative">
+            <div class="texture-overlay"></div>
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center relative z-10">
+                <div class="order-2 md:order-1 animate-on-scroll">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-full h-full border-2 border-oro-antiguo rounded-sm"></div>
+                        <img src="images/dim_sum.png" alt="Arte Culinario"
+                            class="relative w-full h-[500px] object-cover rounded-sm shadow-2xl filter sepia-[0.2]">
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 animate-on-scroll delay-200">
+                    <h2 class="text-4xl font-cinzel font-bold text-negro-tinta mb-6">
+                        <span class="text-rojo-imperial">Nuestra</span> Esencia
+                    </h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        En el corazón de Neiva, Chao Guo no es solo un restaurante; es un santuario culinario.
+                        Rescatamos recetas de las dinastías antiguas y las preparamos con técnicas que respetan el
+                        tiempo y la paciencia.
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                        Cada plato cuenta una historia de especias viajeras, fuego controlado y equilibrio perfecto
+                        entre el Yin y el Yang de los sabores.
+                    </p>
+                    <div class="flex gap-8">
+                        <div class="text-center">
+                            <span class="block text-3xl font-cinzel font-bold text-oro-antiguo">15+</span>
+                            <span class="text-sm text-gray-500 uppercase tracking-wider">Años de Tradición</span>
+                        </div>
+                        <div class="text-center">
+                            <span class="block text-3xl font-cinzel font-bold text-oro-antiguo">100%</span>
+                            <span class="text-sm text-gray-500 uppercase tracking-wider">Ingredientes Frescos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-24 px-6 bg-negro-tinta text-white relative bg-pattern-clouds bg-fixed">
+            <div class="absolute inset-0 bg-black/80"></div> <!-- Overlay to darken pattern -->
+            <div class="relative z-10 max-w-7xl mx-auto">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <span class="text-oro-antiguo font-cinzel tracking-widest uppercase text-sm">Gastronomía
+                        Exquisita</span>
+                    <h2 class="text-5xl font-cinzel font-bold text-white mt-2 mb-6">Carta Imperial</h2>
+                    <div class="w-16 h-1 bg-rojo-imperial mx-auto"></div>
+                </div>
+
+                <!-- Stylish Filters -->
+                <div class="flex flex-wrap justify-center gap-4 mb-16 animate-on-scroll delay-100" id="menu-filters">
+                    <button
+                        class="filter-btn active px-6 py-2 border border-oro-antiguo/50 text-oro-antiguo font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="all">TODOS</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="entradas">ENTRADAS</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="sopas">SOPAS</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="arroces">ARROCES</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="pastas">PASTAS</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="pollo">POLLO</button>
+                    <button
+                        class="filter-btn px-6 py-2 border border-oro-antiguo/50 text-gray-400 font-cinzel text-sm tracking-widest hover:bg-oro-antiguo hover:text-negro-tinta transition-all duration-300"
+                        data-filter="carne">CARNE</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-container">
+                    <!-- Item Template with improved design -->
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="entradas">
+                        <div class="relative h-56 overflow-hidden">
+                            <div class="absolute inset-0 bg-gray-800 animate-pulse"></div>
+                            <!-- Skeleton loader effect -->
+                            <!-- Using actual images if available or nice placeholders -->
+                            <img src="images/spring_rolls.png" alt="Lumpias"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span
+                                    class="px-3 py-1 bg-rojo-imperial text-white text-xs font-bold tracking-wider uppercase">Recomendado</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Lumpias (2 und)</h3>
+                                <span class="text-lg font-bold text-white">$8.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">Rollitos primavera artesanales,
+                                dorados a la perfección y servidos con nuestra salsa agridulce secreta.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="entradas">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/dim_sum.png" alt="Wonton"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Wonton Frito</h3>
+                                <span class="text-lg font-bold text-white">$12.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">Crujientes nubes de masa
+                                rellenas de carne sazonada, un clásico irresistible.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="sopas">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/noodles.png" alt="Sopa"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Sopa Wonton</h3>
+                                <span class="text-lg font-bold text-white">$15.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">Caldo cristalino cocido a fuego
+                                lento, con wontons de cerdo y vegetales frescos.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="arroces">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/hero_bg.png" alt="Arroz"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Arroz Chao Guo</h3>
+                                <span class="text-lg font-bold text-white">$30.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">La joya de la corona. Arroz
+                                frito con carnes selectas, vegetales y el toque ahumado del wok.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="pollo">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/peking_duck.png" alt="Pollo"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Pollo Agridulce</h3>
+                                <span class="text-lg font-bold text-white">$24.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">Equilibrio perfecto. Pollo
+                                crujiente bañado en salsa agridulce con piña fresca.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-oro-antiguo/50 transition-all duration-500 hover:-translate-y-2"
+                        data-category="carne">
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="images/hero_bg.png" alt="Carne"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-60">
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-baseline mb-3">
+                                <h3
+                                    class="text-xl font-cinzel font-bold text-oro-antiguo group-hover:text-white transition-colors">
+                                    Carne Mongolesa</h3>
+                                <span class="text-lg font-bold text-white">$27.000</span>
+                            </div>
+                            <p class="text-gray-400 text-sm leading-relaxed font-light">Intensa y picante. Carne
+                                salteada con cebollín y especias que despiertan el paladar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reservas" class="py-24 px-6 bg-crema-papel relative">
+            <div class="texture-overlay"></div>
+            <div class="max-w-4xl mx-auto relative z-10">
+                <div class="bg-white rounded-sm shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                    <div
+                        class="md:w-1/3 bg-rojo-imperial p-8 flex flex-col justify-center items-center text-center text-white">
+                        <h3 class="font-cinzel text-2xl font-bold mb-4">Horarios</h3>
+                        <p class="font-raleway text-sm mb-6">Lun - Dom<br>11:00 AM - 10:00 PM</p>
+                        <div class="w-12 h-1 bg-oro-antiguo mb-6"></div>
+                        <h3 class="font-cinzel text-2xl font-bold mb-4">Contacto</h3>
+                        <p class="font-raleway text-sm">(608) 123 4567<br>Neiva, Huila</p>
+                    </div>
+                    <div class="md:w-2/3 p-10">
+                        <div class="text-center mb-8">
+                            <h2 class="text-3xl font-cinzel font-bold text-negro-tinta mb-2">Reservar Mesa</h2>
+                            <p class="text-gray-500 text-sm">Asegura tu lugar en esta experiencia gastronómica.</p>
+                        </div>
+
+                        <form id="reservation-form" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="space-y-1">
+                                    <label for="name"
+                                        class="text-xs font-bold text-gray-500 uppercase tracking-wider">Nombre</label>
+                                    <input type="text" id="name" required
+                                        class="w-full px-0 py-2 bg-transparent border-b-2 border-gray-200 focus:border-rojo-imperial focus:outline-none transition-colors font-raleway">
+                                </div>
+                                <div class="space-y-1">
+                                    <label for="phone"
+                                        class="text-xs font-bold text-gray-500 uppercase tracking-wider">Teléfono</label>
+                                    <input type="tel" id="phone" required
+                                        class="w-full px-0 py-2 bg-transparent border-b-2 border-gray-200 focus:border-rojo-imperial focus:outline-none transition-colors font-raleway">
+                                </div>
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div class="space-y-1">
+                                    <label for="date"
+                                        class="text-xs font-bold text-gray-500 uppercase tracking-wider">Fecha</label>
+                                    <input type="date" id="date" required
+                                        class="w-full px-0 py-2 bg-transparent border-b-2 border-gray-200 focus:border-rojo-imperial focus:outline-none transition-colors font-raleway text-gray-600">
+                                </div>
+                                <div class="space-y-1">
+                                    <label for="guests"
+                                        class="text-xs font-bold text-gray-500 uppercase tracking-wider">Personas</label>
+                                    <input type="number" id="guests" min="1" max="20" required
+                                        class="w-full px-0 py-2 bg-transparent border-b-2 border-gray-200 focus:border-rojo-imperial focus:outline-none transition-colors font-raleway">
+                                </div>
+                            </div>
+                            <button type="submit"
+                                class="w-full py-4 bg-negro-tinta text-white font-cinzel font-bold tracking-widest hover:bg-rojo-imperial transition-colors duration-300 mt-4 shadow-lg">
+                                CONFIRMAR RESERVA
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-negro-tinta text-white py-16 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center">
+            <div class="mb-8">
+                <h2 class="text-3xl font-cinzel font-bold text-oro-antiguo tracking-widest">CHAO GUO</h2>
+            </div>
+            <div class="flex space-x-8 mb-8">
+                <a href="#"
+                    class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-oro-antiguo hover:border-oro-antiguo hover:text-negro-tinta transition-all duration-300">
+                    <span class="sr-only">Facebook</span>
+                    F
+                </a>
+                <a href="#"
+                    class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-oro-antiguo hover:border-oro-antiguo hover:text-negro-tinta transition-all duration-300">
+                    <span class="sr-only">Instagram</span>
+                    I
+                </a>
+                <a href="#"
+                    class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-oro-antiguo hover:border-oro-antiguo hover:text-negro-tinta transition-all duration-300">
+                    <span class="sr-only">WhatsApp</span>
+                    W
+                </a>
+            </div>
+            <p class="text-gray-500 text-sm font-raleway">
+                &copy; 2025 Chao Guo. Todos los derechos reservados.<br>
+                Diseñado para la excelencia.
+            </p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>

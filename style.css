@@ -1,0 +1,41 @@
+/* 
+   style.css 
+   Minimal overrides for specific scrollbar styling and keyframe animations 
+   that are easier to manage here than in Tailwind config.
+*/
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0F172A;
+    /* Negro Tinta */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #800000;
+    /* Rojo Imperial */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #C5A059;
+    /* Oro Antiguo */
+}
+
+/* Smooth Scroll Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Utility for hiding scrollbar in some containers if needed */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
